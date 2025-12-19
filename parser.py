@@ -217,7 +217,7 @@ def main():
     print("C/C++ Code Parser and Validator")
     print("-" * 60)
     print("\nEnter your C/C++ code.")
-    print("Type 'STOP' on a new line after write the code to finish:\n")
+    print("Type 'END' on a new line after write the code to finish:\n")
     
     # Read multi-line input
     lines = []
